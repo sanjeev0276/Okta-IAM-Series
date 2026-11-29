@@ -1,4 +1,4 @@
-# Okta Series Project
+# 📦 Okta Series Project
 ![Okta](https://img.shields.io/badge/Okta-IAM-007DC1?style=for-the-badge&logo=okta&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-Automation-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![Active Directory](https://img.shields.io/badge/Active%20Directory-Integration-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
@@ -11,11 +11,11 @@
 **Certification Focus:** Preparing for Okta Certified Professional (OCP)  
 **Environment:** Okta Developer Tenant (*.okta.com - redacted) 
 
-## 6 Labs Architecture Overview
+## 🗺️ 6 Labs Architecture Overview
 Conceptual HR Source (simulated) → AD `allenlab.local` → Okta `*.okta.com - redacted` → RBAC Groups → Apps (Slack, Workspace, SharePoint) → Adaptive MFA / Zero Trust → JML Automation
  ![Architecture_Overview](Overall_Architecture.png)
 
-## Quick Navigation and Lab Execution Status
+## 🧭 Quick Navigation and Lab Execution Status
 <a id="lab-execution-status"></a>
 | Lab       | Focus Area                                | Status    | Jump to Lab                                                                  |
 |-----------|-------------------------------------------|-----------|------------------------------------------------------------------------------|
@@ -27,7 +27,7 @@ Conceptual HR Source (simulated) → AD `allenlab.local` → Okta `*.okta.com - 
 | **Lab 6** | JML Lifecycle Automation | Completed | [Go to Lab 6 >>](#lab-6-okta-jml-lifecycle-automation) |
 
 ---
-## Executive Summary and Business Impact
+## 📈 Executive Summary and Business Impact
 Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO, Adaptive MFA, RBAC, and automated Joiner-Mover-Leaver (JML) processes across six hands-on labs.
 - **Identity Foundation:** Configured an Okta tenant with custom attributes, group-based RBAC, and authentication policies.
 - **Identity Lifecycle:** AD integration, Delegated Authentication, and PowerShell-driven JML automation.
@@ -36,14 +36,14 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 - **Environment Scale:** Managed 20+ AD users, 6 groups, 3 SAML applications, and 22 MFA policies.
 
 ---
-## Key Skills Demonstrated
+## 🛠️ Key Skills Demonstrated
 - Okta Administration & Identity Management
 - Active Directory Integration & Delegated Authentication
 - RBAC & Access Governance
 - SAML 2.0 Federation & Single Sign-On (SSO)
 - Adaptive MFA & JML Lifecycle Automation
 
-## Technologies Used
+## 🧰 Technologies Used
 
 | Category | Technologies |
 |-----------|-------------|
@@ -54,7 +54,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 | Access Management | RBAC, Group-Based Access Control |
 | Automation | PowerShell, CSV Batch Processing |
 
-## Detailed Lab Implementations and Visual Proof
+## 🔍 Detailed Lab Implementations and Visual Proof
 
 <a id="lab-1-okta-tenant-setup--configuration"></a>
 ### Lab 1: Okta Tenant Setup and Configuration
@@ -63,7 +63,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 * Established core tenant infrastructure including branding, directory schema, custom profile attributes, and group structures prior to app assignments.
 * Isolated Global Session Policies from application-level Authentication Policies and Authenticator Enrollment Policies to maintain granular access control.
 <details>
-<summary>📸 <b>Click Here to View Lab 1 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 1 Diagrams and Screenshots >></b></summary>
 
 <br>
 
@@ -101,7 +101,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 * Evaluated standard import workflows: **Incremental Import** for daily delta synchronization vs. **Full Import** for initial reconciliation and bulk schema updates.
 
 <details>
-<summary>📸 <b>Click Here to View Lab 2 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 2 Diagrams and Screenshots >></b></summary>
 
 <br>
 
@@ -131,7 +131,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 * Audited governance bypasses in Okta System Logs (`application.user_membership.add`) to detect direct user-to-app assignments and restore strict RBAC posture.
 
 <details>
-<summary>📸 <b>Click Here to View Lab 3 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 3 Diagrams and Screenshots >></b></summary>
 
 <br>
 
@@ -164,7 +164,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 * Applied least-privilege entitlements through group memberships rather than direct assignments. Verified user access segregation across distinct user profiles in Incognito test sessions.
 
 <details>
-<summary>📸 <b>Click Here to View Lab 4 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 4 Diagrams and Screenshots >></b></summary>
 
 <br>
 
@@ -198,7 +198,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 * Enforced step-up authentication policies on high-value resources (e.g., SharePoint) to challenge active sessions upon accessing sensitive data.
 
 <details>
-<summary>📸 <b>Click Here to View Lab 5 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 5 Diagrams and Screenshots >></b></summary>
 
 <br>
 
@@ -235,7 +235,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 - Supports CSV-driven batch processing for multiple lifecycle actions.
 
 <details>
-<summary>📸 <b>Click Here to View Lab 6 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 6 Diagrams and Screenshots >></b></summary>
 
 <br>
 
@@ -273,7 +273,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 - **CSV input:** [`csv-file/Jml-Batch.csv`](csv-file/Jml-Batch.csv) — Batch lifecycle records.
 - **Batch runner:** [`scripts/JML-Batch.ps1`](scripts/JML-Batch.ps1) — Process CSV records with validation.
 
-#### Validation and Limitations
+#### ⚠️ Validation and Limitations
 
 AD and Okta state changes do not, by themselves, prove downstream application deprovisioning or active-session revocation. Those outcomes require separate validation.
 
@@ -281,14 +281,14 @@ AD and Okta state changes do not, by themselves, prove downstream application de
 
 ---
 
-## Original Repository and Credits
+## 🧬 Original Repository and Credits
 This hands-on lab series was adapted and built upon the foundational framework provided by [RyanKennon/Okta-Lab-Series](https://github.com/RyanKennon/Okta-Lab-Series). 
 
 
-### What I adapted:
+### 🔀 What I adapted:
 - Lab structure and overall flow
 
-### What I built / added myself:
+### 🛠️ What I built / added myself:
 - Added Overall Architectural diagram, and each lab architecture diagram.
 - Added PowerShell automation scripts.
 - Added screenshots and validation steps.
