@@ -1,10 +1,9 @@
 ## 📦 Okta Series Project
-![Okta](https://img.shields.io/badge/Okta-IAM-007DC1?style=for-the-badge&logo=okta&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-Automation-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Active Directory](https://img.shields.io/badge/Active%20Directory-Integration-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![SAML](https://img.shields.io/badge/SAML%202.0-SSO-FF6B00?style=for-the-badge)
-![MFA](https://img.shields.io/badge/Adaptive%20MFA-Zero%20Trust-00A86B?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
+![Okta](https://img.shields.io/badge/Okta-IAM-007DC1?style=flat-square&logo=okta&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-Automation-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Active Directory](https://img.shields.io/badge/AD-Integration-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+![SAML](https://img.shields.io/badge/SAML_2.0-SSO-FF6B00?style=flat-square)
+![MFA](https://img.shields.io/badge/MFA-Zero_Trust-00A86B?style=flat-square)
 
 **Author:** Sanjeev Shrestha | Dallas–Fort Worth Area, TX (Shrestha Technologies)  
 **Target Roles:** IAM Engineer / Identity Engineer / Okta Engineer / Entra ID Engineer (2027)  
