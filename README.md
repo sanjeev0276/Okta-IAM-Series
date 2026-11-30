@@ -11,11 +11,11 @@
 **Certification Focus:** Preparing for Okta Certified Professional (OCP)  
 **Environment:** Okta Developer Tenant (*.okta.com - redacted) 
 
-## 🗺️ 6 Labs Architecture Overview
+### 🗺️ 6 Labs Architecture Overview
 Conceptual HR Source (simulated) → AD `allenlab.local` → Okta `*.okta.com - redacted` → RBAC Groups → Apps (Slack, Workspace, SharePoint) → Adaptive MFA / Zero Trust → JML Automation
  ![Architecture_Overview](Overall_Architecture.png)
 
-## 🧭 Quick Navigation and Lab Execution Status
+### 🧭 Quick Navigation and Lab Execution Status
 <a id="lab-execution-status"></a>
 | Lab       | Focus Area                                | Status    | Jump to Lab                                                                  |
 |-----------|-------------------------------------------|-----------|------------------------------------------------------------------------------|
@@ -27,7 +27,7 @@ Conceptual HR Source (simulated) → AD `allenlab.local` → Okta `*.okta.com - 
 | **Lab 6** | JML Lifecycle Automation | Completed | [Go to Lab 6 >>](#lab-6-okta-jml-lifecycle-automation) |
 
 ---
-## 📈 Executive Summary and Business Impact
+### 📈 Executive Summary and Business Impact
 Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO, Adaptive MFA, RBAC, and automated Joiner-Mover-Leaver (JML) processes across six hands-on labs.
 - **Identity Foundation:** Configured an Okta tenant with custom attributes, group-based RBAC, and authentication policies.
 - **Identity Lifecycle:** AD integration, Delegated Authentication, and PowerShell-driven JML automation.
@@ -36,14 +36,14 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 - **Environment Scale:** Managed 20+ AD users, 6 groups, 3 SAML applications, and 22 MFA policies.
 
 ---
-## 🛠️ Key Skills Demonstrated
+### 🛠️ Key Skills Demonstrated
 - Okta Administration & Identity Management
 - Active Directory Integration & Delegated Authentication
 - RBAC & Access Governance
 - SAML 2.0 Federation & Single Sign-On (SSO)
 - Adaptive MFA & JML Lifecycle Automation
 
-## 🧰 Technologies Used
+### 🧰 Technologies Used
 
 | Category | Technologies |
 |-----------|-------------|
@@ -54,7 +54,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 | Access Management | RBAC, Group-Based Access Control |
 | Automation | PowerShell, CSV Batch Processing |
 
-## 🔍 Detailed Lab Implementations and Visual Proof
+### 🔍 Detailed Lab Implementations and Visual Proof
 
 <a id="lab-1-okta-tenant-setup--configuration"></a>
 ### Lab 1: Okta Tenant Setup and Configuration
@@ -281,7 +281,7 @@ AD and Okta state changes do not, by themselves, prove downstream application de
 
 ---
 
-## 🧬 Original Repository and Credits
+### 🧬 Original Repository and Credits
 This hands-on lab series was adapted and built upon the foundational framework provided by [RyanKennon/Okta-Lab-Series](https://github.com/RyanKennon/Okta-Lab-Series). 
 
 
