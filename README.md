@@ -279,6 +279,7 @@ AD and Okta state changes do not, by themselves, prove downstream application de
 **[↑ Back to Lab Execution Status](#lab-execution-status)**
 
 ---
+**🌐 Connect with me on LinkedIn:** 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
 
 ### 🧬 Original Repository and Credits
 This hands-on lab series was adapted and built upon the foundational framework provided by [RyanKennon/Okta-Lab-Series](https://github.com/RyanKennon/Okta-Lab-Series). 
