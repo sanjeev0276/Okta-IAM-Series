@@ -6,9 +6,9 @@
 ![MFA](https://img.shields.io/badge/MFA-Zero_Trust-00A86B?style=flat-square)
 
 **Author:** Sanjeev Shrestha | Dallas–Fort Worth Area, TX (Shrestha Technologies)  
-**Target Roles:** IAM Engineer / Identity Engineer / Okta Engineer / Entra ID Engineer (2027)  
+**Target Roles:** IAM/IGA Engineer | Identity Engineer | Okta Engineer | Entra ID Engineer (2027)  
 **Certification Focus:** Preparing for Okta Certified Professional (OCP)  
-**Environment:** Okta Developer Tenant (*.okta.com - redacted) 
+**Environment:** Okta Workforce Identity Cloud | Active Directory | Azure VM | Windows Server 2025 
 
 ### 🗺️ Overall Architecture Overview
 Conceptual HR Source (simulated) → AD `allenlab.local` → Okta `*.okta.com - redacted` → RBAC Groups → Apps (Slack, Workspace, SharePoint) → Adaptive MFA / Zero Trust → JML Automation
