@@ -6,7 +6,7 @@
 ![MFA](https://img.shields.io/badge/MFA-Zero_Trust-00A86B?style=flat-square)
 
 **Author:** Sanjeev Shrestha | DFW, TX (Shrestha Technologies)  
-**Target Roles:** IAM/IGA Engineer | Identity Engineer | Okta Engineer | Entra ID Engineer
+**Target Roles:** IAM/IGA Engineer | Identity Engineer | Okta Engineer | Entra ID Engineer <br>
 **Certification Focus:** Preparing for Okta Certified Professional
 **Environment:** Okta Workforce Identity Cloud | AD | Azure VM | Windows Server 2025 
 
