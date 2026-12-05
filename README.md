@@ -14,7 +14,7 @@
 Conceptual HR (simulated) → AD → Okta → RBAC Groups → Apps (Slack, Workspace, SharePoint) → Adaptive MFA / Zero Trust → JML Automation
  ![Architecture_Overview](Overall_Architecture.png)
 
-### 🧭 Quick Navigation and Lab Execution Status
+### 🧭 Quick Navigation and Status
 <a id="lab-execution-status"></a>
 | Lab       | Focus Area                                | Status    | Jump to Lab                                                                  |
 |-----------|-------------------------------------------|-----------|------------------------------------------------------------------------------|
@@ -26,7 +26,7 @@ Conceptual HR (simulated) → AD → Okta → RBAC Groups → Apps (Slack, Works
 | **Lab 6** | JML Lifecycle Automation | Completed | [Go to Lab 6 >>](#lab-6-okta-jml-lifecycle-automation) |
 
 ---
-### 📈 Executive Summary and Business Impact
+### 📈 Summary and Business Impact
 Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO, Adaptive MFA, RBAC, and automated Joiner-Mover-Leaver (JML) processes across six hands-on labs.
 - **Identity Foundation:** Configured an Okta tenant with custom attributes, group-based RBAC, and authentication policies.
 - **Identity Lifecycle:** AD integration, Delegated Authentication, and PowerShell-driven JML automation.
@@ -53,7 +53,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 | Access Management | RBAC, Group-Based Access Control |
 | Automation | PowerShell, CSV Batch Processing |
 
-### 🔍 Detailed Lab Implementations and Visual Proof
+### 🔍 Lab Details and Visual Proof
 
 <a id="lab-1-okta-tenant-setup--configuration"></a>
 ### Lab 1: Okta Tenant Setup and Configuration
@@ -265,7 +265,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 </details>
 
 ---
-#### 📂 Code & Automation Artifacts (Direct Inspect)
+#### 📂 Code & Automation Artifacts
 - **Joiner:** [`scripts/Joiner.ps1`](scripts/Joiner.ps1) — Create a user and assign configured groups.
 - **Mover:** [`scripts/Mover.ps1`](scripts/Mover.ps1) — Update user attributes and change group memberships.
 - **Leaver:** [`scripts/Leaver.ps1`](scripts/Leaver.ps1) — Disable the account and remove configured group memberships.
@@ -278,7 +278,7 @@ AD and Okta state changes do not, by themselves, prove downstream application de
 
 **[↑ Back to Lab Execution Status](#lab-execution-status)**
 
-### 🧬 Original Repository and Credits
+### 🧬 References and Credits
 This hands-on lab series was adapted and built upon the foundational framework provided by [RyanKennon/Okta-Lab-Series](https://github.com/RyanKennon/Okta-Lab-Series). 
 
 ### 🔀 What I adapted:
