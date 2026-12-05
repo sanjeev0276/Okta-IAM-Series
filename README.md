@@ -232,7 +232,6 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 - Automates Joiner, Mover, and Leaver lifecycle actions using PowerShell and Active Directory.
 - Uses the Okta AD Agent and Full/Incremental Import to validate applicable AD changes in Okta.
 - Supports CSV-driven batch processing for multiple lifecycle actions.
-
 <details>
 <summary>🖼️ <b>Click Here to View Lab 6 Diagrams and Screenshots >></b></summary>
 
@@ -263,17 +262,15 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 * **Finance Group Confirmation:** 
   ![Finance_Group_Confirmation](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/Finance_Group_Confirmation.png)
 </details>
-
 ---
-#### 📂 Code & Automation Artifacts
+### 📂 Code & Automation Artifacts
 - **Joiner:** [`scripts/Joiner.ps1`](scripts/Joiner.ps1) — Create a user and assign configured groups.
 - **Mover:** [`scripts/Mover.ps1`](scripts/Mover.ps1) — Update user attributes and change group memberships.
 - **Leaver:** [`scripts/Leaver.ps1`](scripts/Leaver.ps1) — Disable the account and remove configured group memberships.
 - **CSV input:** [`csv-file/Jml-Batch.csv`](csv-file/Jml-Batch.csv) — Batch lifecycle records.
 - **Batch runner:** [`scripts/JML-Batch.ps1`](scripts/JML-Batch.ps1) — Process CSV records with validation.
 
-#### ⚠️ Validation and Limitations
-
+### ⚠️ Validation and Limitations
 AD and Okta state changes do not, by themselves, prove downstream application deprovisioning or active-session revocation. Those outcomes require separate validation.
 
 **[↑ Back to Lab Execution Status](#lab-execution-status)**
