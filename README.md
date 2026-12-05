@@ -11,7 +11,7 @@
 **Environment:** Okta Workforce Identity Cloud | Active Directory | Azure VM | Windows Server 2025 
 
 ### 🗺️ Overall Architecture Overview
-Conceptual HR (simulated) → AD → Okta → RBAC Groups → Apps (Slack, Workspace, SharePoint) → Adaptive MFA / Zero Trust → JML Automation
+HR → AD → Okta → RBAC Groups → Apps (Slack, Workspace, SharePoint) → Adaptive MFA / Zero Trust → JML Automation
  ![Architecture_Overview](Overall_Architecture.png)
 
 ### 🧭 Quick Navigation and Status
