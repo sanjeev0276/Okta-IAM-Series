@@ -93,7 +93,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-2-active-directory-integration--delegated-authentication"></a>
-### Lab 2: Active Directory Integration and Delegated Authentication
+### Lab 2: AD Agent Syncs Users, AD Checks Password
 
 **Key Learnings and Takeaways:**
 * Configured Active Directory as the authoritative source of truth for user lifecycle operations (`allenlab.local`).
@@ -123,7 +123,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-3-rbac-design--access-sprawl-investigation"></a>
-### Lab 3: RBAC Design and Access Sprawl Investigation
+### Lab 3: RBAC: Build Roles, Remove Sprawl
 
 **Key Learnings and Takeaways:**
 * Enforced end-to-end lifecycle flow: `HR → AD → Okta`. Tested AD account disablement and verified the resulting Okta lifecycle state. Session revocation and downstream application access require separate validation.
