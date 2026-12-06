@@ -62,7 +62,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 * Established core tenant infrastructure including branding, directory schema, custom profile attributes, and group structures prior to app assignments.
 * Isolated Global Session Policies from application-level Authentication Policies and Authenticator Enrollment Policies to maintain granular access control.
 <details>
-<summary>🖼️ <b>Click Here to View Lab 1 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 1 Diagrams and Screenshots ➡️</b></summary>
 
 <br>
 
@@ -100,7 +100,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 * Evaluated standard import workflows: **Incremental Import** for daily delta synchronization vs. **Full Import** for initial reconciliation and bulk schema updates.
 
 <details>
-<summary>🖼️ <b>Click Here to View Lab 2 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 2 Diagrams and Screenshots ➡️</b></summary>
 
 <br>
 
@@ -130,7 +130,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 * Audited governance bypasses in Okta System Logs (`application.user_membership.add`) to detect direct user-to-app assignments and restore strict RBAC posture.
 
 <details>
-<summary>🖼️ <b>Click Here to View Lab 3 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 3 Diagrams and Screenshots ➡️</b></summary>
 
 <br>
 
@@ -163,7 +163,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 * Applied least-privilege entitlements through group memberships rather than direct assignments. Verified user access segregation across distinct user profiles in Incognito test sessions.
 
 <details>
-<summary>🖼️ <b>Click Here to View Lab 4 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 4 Diagrams and Screenshots ➡️</b></summary>
 
 <br>
 
@@ -197,7 +197,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 * Enforced step-up authentication policies on high-value resources (e.g., SharePoint) to challenge active sessions upon accessing sensitive data.
 
 <details>
-<summary>🖼️ <b>Click Here to View Lab 5 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 5 Diagrams and Screenshots ➡️</b></summary>
 
 <br>
 
@@ -233,7 +233,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 - Uses the Okta AD Agent and Full/Incremental Import to validate applicable AD changes in Okta.
 - Supports CSV-driven batch processing for multiple lifecycle actions.
 <details>
-<summary>🖼️ <b>Click Here to View Lab 6 Diagrams and Screenshots >></b></summary>
+<summary>🖼️ <b>Click Here to View Lab 6 Diagrams and Screenshots ➡️</b></summary>
 
 <br>
 
