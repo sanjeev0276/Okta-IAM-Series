@@ -224,7 +224,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 
 ---
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
----
+
 <a id="lab-6-okta-jml-lifecycle-automation"></a>
 ### Lab 6: Okta JML Lifecycle Automation
 
@@ -265,7 +265,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 
 ---
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
-
+---
 ### 📂 Code & Automation Artifacts
 - **Joiner:** [`scripts/Joiner.ps1`](scripts/Joiner.ps1) — Create a user and assign configured groups.
 - **Mover:** [`scripts/Mover.ps1`](scripts/Mover.ps1) — Update user attributes and change group memberships.
@@ -287,6 +287,5 @@ This hands-on lab series was adapted and built upon the foundational framework p
 - Added PowerShell automation scripts.
 - Added screenshots and validation steps.
 - All configurations, testing, and documentation in this repo.
-
 ---
 **🌐 Connect with me on LinkedIn:** 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
