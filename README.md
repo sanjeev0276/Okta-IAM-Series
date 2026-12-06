@@ -262,6 +262,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 * **Finance Group Confirmation:** 
   ![Finance_Group_Confirmation](Lab%206%20-%20Okta%20JML%20Lifecycle%20Automation/Screenshots/Finance_Group_Confirmation.png)
 </details>
+
 ---
 ### 📂 Code & Automation Artifacts
 - **Joiner:** [`scripts/Joiner.ps1`](scripts/Joiner.ps1) — Create a user and assign configured groups.
