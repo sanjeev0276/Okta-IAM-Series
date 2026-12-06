@@ -224,7 +224,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 
 ---
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
-
+---
 <a id="lab-6-okta-jml-lifecycle-automation"></a>
 ### Lab 6: Okta JML Lifecycle Automation
 
