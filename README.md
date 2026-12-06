@@ -8,7 +8,7 @@
 **Author:** Sanjeev Shrestha | DFW, TX (Shrestha Technologies)  
 **Target Roles:** IAM/IGA Engineer | Identity Engineer | Okta Engineer | Entra ID Engineer <br>
 **Certification:** Preparing for Okta Certified Professional <br>
-**Environment:** Okta Workforce Identity Cloud | AD | Azure VM | Windows Server 2025 
+**Environment:** Okta Identity Cloud | AD | Azure VM | Windows Server 2025 
 
 ### 🗺️ Overall Architecture Overview
 HR → AD → Okta → RBAC Groups → Apps (Slack, Workspace, SharePoint) → Adaptive MFA / Zero Trust → JML Automation
