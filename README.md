@@ -264,6 +264,8 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 </details>
 
 ---
+### [↑ Back to Lab Execution Status](#lab-execution-status)
+
 ### 📂 Code & Automation Artifacts
 - **Joiner:** [`scripts/Joiner.ps1`](scripts/Joiner.ps1) — Create a user and assign configured groups.
 - **Mover:** [`scripts/Mover.ps1`](scripts/Mover.ps1) — Update user attributes and change group memberships.
@@ -273,8 +275,6 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 
 ### ⚠️ Validation and Limitations
 AD and Okta state changes do not, by themselves, prove downstream application deprovisioning or active-session revocation. Those outcomes require separate validation.
-
-### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 ### 🧬 References and Credits
 This hands-on lab series was adapted and built upon the foundational framework provided by [RyanKennon/Okta-Lab-Series](https://github.com/RyanKennon/Okta-Lab-Series). 
@@ -290,12 +290,3 @@ This hands-on lab series was adapted and built upon the foundational framework p
 
 ---
 **🌐 Connect with me on LinkedIn:** 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
-
-
-
-
-
-
-
-
-
