@@ -6,7 +6,7 @@
 ![MFA](https://img.shields.io/badge/MFA-Zero_Trust-00A86B?style=flat-square)
 
 **• Author:** Sanjeev Shrestha | DFW, TX  
-**• Target Roles:** IAM/IGA Engineer | SailPoint Engineer | Okta Engineer | Entra ID Engineer  <br>
+**• Target Roles:** IAM/IGA Engineer | Entra ID • Okta • SailPoint • Active Directory | Engineer <br>
 **• Environment:** Okta Identity Cloud | AD | Azure VM | Windows Server 2025 <br>
 **• LinkedIn**: www.linkedin.com/in/sanjeev-shrestha-iam
 ### 🗺️ Overall Architecture Overview
