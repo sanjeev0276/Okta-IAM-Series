@@ -10,7 +10,6 @@
 **• Environment:** Okta Identity Cloud | AD | Azure VM | Windows Server 2025 <br>
 **• LinkedIn**: www.linkedin.com/in/sanjeev-shrestha-iam
 ### 🗺️ Overall Architecture Overview
-HR → AD → Okta → RBAC Groups → Apps (Slack, Workspace, SharePoint) → Adaptive MFA / Zero Trust → JML Automation
  ![Architecture_Overview](Overall_Architecture.png)
 
 ### 🧭 Quick Navigation and Status
