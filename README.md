@@ -15,14 +15,14 @@
 ---
 ### 🧭 Quick Navigation and Status
 <a id="lab-execution-status"></a>
-| Lab       | Focus Area                                | Status    | Jump to Lab                                                                  |
-|-----------|-------------------------------------------|-----------|------------------------------------------------------------------------------|
-| **Lab01** | Tenant Setup & Core Identity Foundation | ✅ | [**Go to Lab 1 ➡️**](#lab-1-okta-tenant-setup--configuration) |
-| **Lab02** | AD Integration & DelAuth | ✅ | [**Go to Lab 2 ➡️**](#lab-2-active-directory-integration--delegated-authentication) |
-| **Lab03** | RBAC Design & Access Sprawl Investigation | ✅ | [**Go to Lab 3 ➡️**](#lab-3-rbac-design--access-sprawl-investigation) |
-| **Lab04** | SAML 2.0 Application Integration | ✅ | [**Go to Lab 4 ➡️**](#lab-4-saml-20-application-integration) |
-| **Lab05** | Adaptive MFA, Step-Up & Zero Trust | ✅ | [**Go to Lab 5 ➡️**](#lab-5-adaptive-mfa-step-up-authentication--zero-trust) |
-| **Lab06** | JML Lifecycle Automation | ✅ | [**Go to Lab 6 ➡️**](#lab-6-okta-jml-lifecycle-automation) |
+|Lab|Key Area|Done|
+|-|-|-|
+|[**Go to Lab01  ➡️**](#lab-1-RBAC-Model)|Tenant Setup & Core Identity Foundation|✅|
+|[**Go to Lab02  ➡️**](#lab-2-SAML-SSO-Integration)|AD Integration & DelAuth|✅|
+|[**Go to Lab03  ➡️**](#lab-3-MFA-Policy)|RBAC Design & Access Sprawl Investigation|✅|
+|[**Go to Lab04  ➡️**](#lab-4-JML-Lifecycle)|SAML 2.0 Application Integration|✅|
+|[**Go to Lab05  ➡️**](#lab-5-adaptive-mfa-step-up-authentication--zero-trust)|Adaptive MFA, Step-Up & Zero Trust|✅|
+|[**Go to Lab06  ➡️**](#lab-6-okta-jml-lifecycle-automation)|JML Lifecycle Automation|✅|
 
 ---
 ### 📈 Summary and Business Impact
@@ -51,7 +51,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 | Access Management | RBAC, Group-Based Access Control |
 | AI-Assisted Engineering | Claude, ChatGPT, Copilot, Grok, Gemini |
 
-<a id="lab-1-okta-tenant-setup--configuration"></a>
+<a id="lab-1-RBAC-Model"></a>
 ### 🔍 Lab 1: Okta Tenant Setup and Configuration
 **🔑 Key Learnings and Takeaways:**
 * Established core tenant infrastructure including branding, directory schema, custom profile attributes, and group structures prior to app assignments.
@@ -87,7 +87,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 ---
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
-<a id="lab-2-active-directory-integration--delegated-authentication"></a>
+<a id="lab-2-SAML-SSO-Integration"></a>
 ### 🔍 Lab 2: AD Agent Syncs Users, AD Checks Password
 **🔑 Key Learnings and Takeaways:**
 * Configured Active Directory as the authoritative source of truth for user lifecycle operations (`allenlab.local`).
@@ -116,7 +116,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 ---
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
-<a id="lab-3-rbac-design--access-sprawl-investigation"></a>
+<a id="lab-3-MFA-Policy"></a>
 ### 🔍 Lab 3: RBAC: Build Roles, Remove Sprawl
 **🔑 Key Learnings and Takeaways:**
 * Enforced end-to-end lifecycle flow: `HR → AD → Okta`. Tested AD account disablement and verified the resulting Okta lifecycle state. Session revocation and downstream application access require separate validation.
@@ -148,7 +148,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 ---
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
-<a id="lab-4-saml-20-application-integration"></a>
+<a id="lab-4-JML-Lifecycle"></a>
 ### 🔍 Lab 4: SAML 2.0 Application Integration
 **🔑 Key Learnings and Takeaways:**
 * Configured custom SAML 2.0 integrations with multiple Service Providers (Slack, Google Workspace, SharePoint).
