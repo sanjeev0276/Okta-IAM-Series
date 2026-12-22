@@ -17,12 +17,12 @@
 <a id="lab-execution-status"></a>
 |Lab|Key Area|Done|
 |-|-|-|
-|[**Go to Lab01  ➡️**](#lab-1-RBAC-Model)|Tenant Setup & Core Identity Foundation|✅|
-|[**Go to Lab02  ➡️**](#lab-2-SAML-SSO-Integration)|AD Integration & DelAuth|✅|
-|[**Go to Lab03  ➡️**](#lab-3-MFA-Policy)|RBAC Design & Access Sprawl Investigation|✅|
-|[**Go to Lab04  ➡️**](#lab-4-JML-Lifecycle)|SAML 2.0 Application Integration|✅|
-|[**Go to Lab05  ➡️**](#lab-5-adaptive-mfa-step-up-authentication--zero-trust)|Adaptive MFA, Step-Up & Zero Trust|✅|
-|[**Go to Lab06  ➡️**](#lab-6-okta-jml-lifecycle-automation)|JML Lifecycle Automation|✅|
+|[**Go to Lab01➡️**](#lab-1-RBAC-Model)|Tenant Setup & Core Identity Foundation|✅|
+|[**Go to Lab02➡️**](#lab-2-SAML-SSO-Integration)|AD Integration & DelAuth|✅|
+|[**Go to Lab03➡️**](#lab-3-MFA-Policy)|RBAC Design & Access Sprawl Investigation|✅|
+|[**Go to Lab04➡️**](#lab-4-JML-Lifecycle)|SAML 2.0 Application Integration|✅|
+|[**Go to Lab05➡️**](#lab-5-adaptive-mfa-step-up-authentication--zero-trust)|Adaptive MFA, Step-Up & Zero Trust|✅|
+|[**Go to Lab06➡️**](#lab-6-okta-jml-lifecycle-automation)|JML Lifecycle Automation|✅|
 
 ---
 ### 📈 Summary and Business Impact
