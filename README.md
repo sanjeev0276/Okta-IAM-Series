@@ -51,10 +51,8 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 | Access Management | RBAC, Group-Based Access Control |
 | AI-Assisted Engineering | Claude, ChatGPT, Copilot, Grok, Gemini |
 
-### 🔍 Lab Details and Visual Proof
-
 <a id="lab-1-okta-tenant-setup--configuration"></a>
-### Lab 1: Okta Tenant Setup and Configuration
+### 🔍 Lab 1: Okta Tenant Setup and Configuration
 **🔑 Key Learnings and Takeaways:**
 * Established core tenant infrastructure including branding, directory schema, custom profile attributes, and group structures prior to app assignments.
 * Isolated Global Session Policies from application-level Authentication Policies and Authenticator Enrollment Policies to maintain granular access control.
@@ -90,7 +88,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-2-active-directory-integration--delegated-authentication"></a>
-### Lab 2: AD Agent Syncs Users, AD Checks Password
+### 🔍 Lab 2: AD Agent Syncs Users, AD Checks Password
 **🔑 Key Learnings and Takeaways:**
 * Configured Active Directory as the authoritative source of truth for user lifecycle operations (`allenlab.local`).
 * Evaluated standard import workflows: **Incremental Import** for daily delta synchronization vs. **Full Import** for initial reconciliation and bulk schema updates.
@@ -119,7 +117,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-3-rbac-design--access-sprawl-investigation"></a>
-### Lab 3: RBAC: Build Roles, Remove Sprawl
+### 🔍 Lab 3: RBAC: Build Roles, Remove Sprawl
 **🔑 Key Learnings and Takeaways:**
 * Enforced end-to-end lifecycle flow: `HR → AD → Okta`. Tested AD account disablement and verified the resulting Okta lifecycle state. Session revocation and downstream application access require separate validation.
 * Audited governance bypasses in Okta System Logs (`application.user_membership.add`) to detect direct user-to-app assignments and restore strict RBAC posture.
@@ -151,7 +149,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-4-saml-20-application-integration"></a>
-### Lab 4: SAML 2.0 Application Integration
+### 🔍 Lab 4: SAML 2.0 Application Integration
 **🔑 Key Learnings and Takeaways:**
 * Configured custom SAML 2.0 integrations with multiple Service Providers (Slack, Google Workspace, SharePoint).
 * Applied least-privilege entitlements through group memberships rather than direct assignments. Verified user access segregation across distinct user profiles in Incognito test sessions.
@@ -184,7 +182,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-5-adaptive-mfa-step-up-authentication--zero-trust"></a>
-### Lab 5: Adaptive MFA, Step-Up Authentication and Zero Trust
+### 🔍 Lab 5: Adaptive MFA, Step-Up Authentication and Zero Trust
 **🔑 Key Learnings and Takeaways:**
 * Defined trusted vs. untrusted IP Network Zones. Constructed Adaptive Sign-On Rules to require MFA or block access based on client network context.
 * Enforced step-up authentication policies on high-value resources (e.g., SharePoint) to challenge active sessions upon accessing sensitive data.
@@ -219,7 +217,7 @@ Implemented an end-to-end IAM environment using Okta, Active Directory, SAML SSO
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-6-okta-jml-lifecycle-automation"></a>
-### Lab 6: Okta JML Lifecycle Automation
+### 🔍 Lab 6: Okta JML Lifecycle Automation
 **🔑 Key Learnings & Takeaways:**
 - Automates Joiner, Mover, and Leaver lifecycle actions using PowerShell and Active Directory.
 - Uses the Okta AD Agent and Full/Incremental Import to validate applicable AD changes in Okta.
